@@ -24,11 +24,14 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 
 ### Areas of Interest
 
-- **Data Engineering:** Batch ingestion, data quality, dimensional modeling, orchestration, and query performance.
-- **Data Science:** Exploratory analysis, statistical reasoning, and communicating findings through dashboards.
-- **Machine Learning:** Risk modeling, model evaluation, and explainable predictions.
-- **Applied AI:** Retrieval systems, document processing, and speech applications, with clear attention to what is implemented and validated.
+- **ML Engineer:** Develop, fine-tune, and evaluate models for practical problems.
+- **AI Engineer:** Build useful AI applications with LLMs, RAG, and agents.
+- **Analytics Engineer:** Transform raw data into reliable data pipelines and conduct analysis to uncover insights.
 
+## Recognition
+
+- **Top 2 - MDS Datathon FTU2 2026** - First runner-up for a team project on Cozy brand health and growth opportunities.
+- **Top 10 - UIT Data Science Challenge 2026** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
 ## Featured Work
 
 | Project | What I built | Focus |
