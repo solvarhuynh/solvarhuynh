@@ -22,16 +22,17 @@ Data Engineering student at HCMC University of Technology and Engineering.
 
 I build practical data and AI projects, with a focus on reliable data workflows, risk analytics, and applications that make analytical results usable.
 
+## Recognition
+
+- **Top 2 - MDS Datathon FTU2 2026** - First runner-up for a team project on Cozy brand health and growth opportunities.
+- **Top 10 - UIT Data Science Challenge 2026** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
+  
 ### Areas of Interest
 
 - **ML Engineer:** Develop, fine-tune, and evaluate models for practical problems.
 - **AI Engineer:** Build useful AI applications with LLMs, RAG, and agents.
 - **Analytics Engineer:** Transform raw data into reliable data pipelines and conduct analysis to uncover insights.
-
-## Recognition
-
-- **Top 2 - MDS Datathon FTU2 2026** - First runner-up for a team project on Cozy brand health and growth opportunities.
-- **Top 10 - UIT Data Science Challenge 2026** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
+  
 ## Featured Work
 
 | Project | What I built | Focus |
