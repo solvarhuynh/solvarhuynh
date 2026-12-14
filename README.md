@@ -6,7 +6,7 @@
 # Nghĩa Huỳnh
 
 
-<img src="https://img.shields.io/badge/Work-Data%20%26%20Science%20%7C%20Machine%20Learning%20%26%20AI%20Engineering-161B22?style=flat-square&labelColor=555555" alt="Work: Data Science | Machine Learning | AI Engineering">
+<img src="https://img.shields.io/badge/Work-Data%20Science%20%26%20Machine%20Learning%20%26%20AI%20Engineering-161B22?style=flat-square&labelColor=555555" alt="Work: Data Science | Machine Learning | AI Engineering">
 <img src="https://img.shields.io/badge/Focus-Data%20%26%20AI%20Systems-2563EB?style=flat-square&labelColor=555555" alt="Focus: Data & AI Systems">
 
 Data Engineering student at HCMC University of Technology and Engineering.
