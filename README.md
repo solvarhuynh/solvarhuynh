@@ -26,8 +26,8 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 
 - **[Top 2 - MDS Datathon FTU2 2026](https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026)** - First runner-up for a team project on Cozy brand health and growth opportunities.
 - **[Top 3 - Hackathon UTE 2026](https://github.com/solvarhuynh/hackathon-ute-2026)** - Built ShipCODE SENTINAL, an AI-powered scam detection app, with the ShipCODE team.
-- **[Top 10 - UIT Data Science Challenge 2026](https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026)** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
-- **[Top 1 - Take Ownership Build Challenge](https://github.com/solvarhuynh/take-ownership-aws)** - Built a refurbished tech web shop in 90 minutes with Kiro and AgentWorks.
+- **[Top 10 - UIT DSC 2026](https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026)** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
+- **[Top 1 - TOBC 2026](https://github.com/solvarhuynh/take-ownership-aws)** - Built a refurbished tech web shop in 90 minutes with Kiro and AgentWorks.
 
 ## Interests
 
@@ -91,17 +91,17 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 ## How I Work
 
 ```text
-data-driven        Use evidence to guide analysis and product decisions
-pipeline-focused   Make data movement traceable and repeatable
-end-to-end         Connect ingestion, modeling, and user-facing outputs
-validation-minded  Distinguish implemented features from measured results
+eval-driven          Benchmark changes against baselines, error cases, and real trade-offs
+system-minded        Connect data prep, retrieval, model inference, and usable APIs
+reproducible         Keep experiments, schemas, and pipelines versioned and testable
+pragmatic            Ship working prototypes fast, then iterate on latency and reliability
 ```
 
 ## What I'm Learning
 
 I'm currently exploring:
 
-- Retrieval and document AI systems grounded in structured data and citations.
-- Practical risk modeling with interpretable evaluation and clear limitations.
-- Reliable batch pipelines, data quality, and analytical warehouse design.
-- Ways to turn project work into useful, well-documented applications.
+- **Multimodal Document AI & Retrieval:** Layout-aware parsing, hybrid dense/sparse search, and citation-grounded extraction.
+- **LLM Adaptation & Serving:** Parameter-efficient fine-tuning (QLoRA), structured outputs, and low-latency inference optimization.
+- **Agentic Workflows & Evaluation:** Tool-using agents (LangGraph, MCP) backed by automated eval harnesses and failure-case analysis.
+- **Interpretable Risk & Tabular ML:** Feature engineering, gradient boosting, and SHAP-based model explainability deployed behind FastAPI and Docker.
