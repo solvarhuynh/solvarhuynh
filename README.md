@@ -22,29 +22,73 @@ Data Engineering student at HCMC University of Technology and Engineering.
 
 I build practical data and AI projects, with a focus on reliable data workflows, risk analytics, and applications that make analytical results usable.
 
-## Recognition
+## Awards
 
-- **Top 2 - MDS Datathon FTU2 2026** - First runner-up for a team project on Cozy brand health and growth opportunities.
-- **Top 10 - UIT Data Science Challenge 2026** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
-  
-### Areas of Interest
+- **[Top 2 - MDS Datathon FTU2 2026](https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026)** - First runner-up for a team project on Cozy brand health and growth opportunities.
+- **[Top 3 - Hackathon UTE 2026](https://github.com/solvarhuynh/hackathon-ute-2026)** - Built ShipCODE SENTINAL, an AI-powered scam detection app, with the ShipCODE team.
+- **[Top 10 - UIT Data Science Challenge 2026](https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026)** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
+- **[Top 1 - Take Ownership Build Challenge](https://github.com/solvarhuynh/take-ownership-aws)** - Built a refurbished tech web shop in 90 minutes with Kiro and AgentWorks.
+
+## Interests
 
 - **ML Engineer:** Develop, fine-tune, and evaluate models for practical problems.
 - **AI Engineer:** Build useful AI applications with LLMs, RAG, and agents.
 - **Analytics Engineer:** Transform raw data into reliable data pipelines and conduct analysis to uncover insights.
-  
-## Featured Work
 
-| Project | What I built | Focus |
-|---|---|---|
-| [Insurance Risk Platform](https://github.com/solvarhuynh/insurance-risk-platform) | Batch ingestion and lineage, a SQL Server dimensional warehouse, quality gates, Airflow workflows, and a Dash analytics app. Processes two independent insurance datasets without joining them. | Data Engineering, SQL Server, Airflow, Analytics |
-| [Credit Risk Analytics](https://github.com/solvarhuynh/credit-risk-analytics-and-prediction) | Team project analyzing Lending Club data (29.9M records), with default-risk models, SHAP explanations, expected-loss analysis, a Power BI dashboard, and a Plotly Dash app. The documented XGBoost AUC is 0.7232. | Machine Learning, Credit Risk, Power BI |
-| [MDS Datathon FTU2 2026](https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026) | First runner-up team project analyzing Cozy ready-to-drink tea brand health and proposing growth actions from survey analysis and market research. | Data Analysis, Market Research, Datathon |
-| [UIT Data Science Challenge 2026](https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026) | Team-built Vietnamese legal RAG system for legal-document retrieval and citation-grounded QA, with structured legal ETL, hybrid dense/sparse search, reranking, and local open-weight models. | Data Engineering, NLP, RAG |
-| [AWS Multilingual TTS](https://github.com/solvarhuynh/aws-multilingual-tts) | Team course project for web and mobile text-to-speech, document input, audio playback, and MP3 export. The repository documents which provider and deployment requirements are implemented and which still need validation. | Python, React, Expo, AWS |
-| [DocAI Platform](https://github.com/solvarhuynh/docai-platform) | Early-stage scaffold comparing classic OCR/KIE and VLM-native approaches for invoice and contract extraction behind a shared API and output schema. Parsing routes are not implemented yet. | FastAPI, React, Document AI |
+## Projects
 
-## How I Build
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/hackathon-ute-2026">Hackathon - ShipCODE SENTINAL</a></h3>
+<p>Scam analysis for text, images, links, and audio, with a shared API for web, mobile, and Telegram. Top 3 at Hackathon UTE 2026.</p>
+<p><sub>AI · FastAPI · PostgreSQL · React · Expo</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026">Vietnamese Legal RAG</a></h3>
+<p>Legal corpus preparation, hybrid search, model fine-tuning, and evidence-based question answering. Top 10 at UIT DSC 2026.</p>
+<p><sub>Data Pipelines · NLP · RAG · XGBoost · Modal</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/docai-platform">DocAI Platform</a></h3>
+<p>Contract review project exploring OCR and vision-language pipelines for structured clause extraction with source references.</p>
+<p><sub>Document Processing · OCR · VLMs · FastAPI · React</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/aws-multilingual-tts">AWS Multilingual TTS</a></h3>
+<p>Web and mobile speech synthesis with document input, translation, asynchronous audio jobs, and shared recording history on AWS.</p>
+<p><sub>Text-to-Speech · AWS Lambda · S3 · Python · React · Expo</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/credit-risk-modeling">Credit Risk Analytics</a></h3>
+<p>Lending Club data pipelines, quality checks, and EDA, alongside default-risk models, SHAP explanations, and Power BI/Dash dashboards.</p>
+<p><sub>Data Engineering · EDA · XGBoost · SHAP · Power BI · Dash</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/vn-used-car-pricing">Vietnam Used Car Pricing</a></h3>
+<p>Web scraping, ETL, and statistical analysis of Vietnam's used car market, with price prediction, clustering, and a Shiny dashboard.</p>
+<p><sub>R · ETL · Statistics · Machine Learning · SQLite · Shiny</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/insurance-risk-platform">Insurance Risk Platform</a></h3>
+<p>Insurance ETL, dimensional warehousing, quality gates, and risk dashboards, with a bounded historical claim-classification workflow.</p>
+<p><sub>Data Engineering · SQL Server · Airflow · scikit-learn · Dash</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026">MDS Datathon FTU2 2026</a></h3>
+<p>Survey data cleaning, brand health analysis, and visual storytelling to guide Cozy's growth strategy. Top 2 at MDS Datathon FTU2 2026.</p>
+<p><sub>Python · pandas · Data Analysis · Visualization · Market Research</sub></p>
+</td>
+</tr>
+</table>
+
+## How I Work
 
 ```text
 data-driven        Use evidence to guide analysis and product decisions
@@ -53,11 +97,11 @@ end-to-end         Connect ingestion, modeling, and user-facing outputs
 validation-minded  Distinguish implemented features from measured results
 ```
 
-## Current Direction
+## What I'm Learning
 
 I'm currently exploring:
 
-- Reliable batch pipelines, data quality, and analytical warehouse design.
-- Practical risk modeling with interpretable evaluation and clear limitations.
 - Retrieval and document AI systems grounded in structured data and citations.
+- Practical risk modeling with interpretable evaluation and clear limitations.
+- Reliable batch pipelines, data quality, and analytical warehouse design.
 - Ways to turn project work into useful, well-documented applications.
