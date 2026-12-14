@@ -27,7 +27,7 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 - **[Top 2 - MDS Datathon FTU2 2026](https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026)** - First runner-up for a team project on Cozy brand health and growth opportunities.
 - **[Top 3 - Hackathon UTE 2026](https://github.com/solvarhuynh/hackathon-ute-2026)** - Built ShipCODE SENTINAL, an AI-powered scam detection app, with the ShipCODE team.
 - **[Top 10 - UIT DSC 2026](https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026)** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
-- **[Top 1 - TOBC 2026](https://github.com/solvarhuynh/take-ownership-aws)** - Built a refurbished tech web shop in 90 minutes with Kiro and AgentWorks.
+- **[Top 1 - TOBC-AWS 2026](https://github.com/solvarhuynh/take-ownership-aws)** - Built a refurbished tech web shop in 90 minutes with Kiro and AgentWorks.
 
 ## Interests
 
