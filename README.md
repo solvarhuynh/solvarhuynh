@@ -40,7 +40,7 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/solvarhuynh/hackathon-ute-2026">Hackathon - ShipCODE SENTINAL</a></h3>
+<h3><a href="https://github.com/solvarhuynh/hackathon-ute-2026">ShipCODE SENTINAL</a></h3>
 <p>Scam analysis for text, images, links, and audio, with a shared API for web, mobile, and Telegram. Top 3 at Hackathon UTE 2026.</p>
 <p><sub>AI · FastAPI · PostgreSQL · React · Expo</sub></p>
 </td>
