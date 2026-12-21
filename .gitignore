@@ -1,0 +1,21 @@
+# LaTeX build intermediates; keep the CV source and final PDF.
+/cv/*.aux
+/cv/*.log
+/cv/*.out
+/cv/*.fls
+/cv/*.fdb_latexmk
+/cv/*.synctex.gz
+/cv/*.synctex(busy)
+/cv/*.toc
+/cv/*.lof
+/cv/*.lot
+/cv/*.bbl
+/cv/*.blg
+/cv/*.xdv
+/cv/*.dvi
+/cv/*.nav
+/cv/*.snm
+/cv/*.vrb
+
+# Empty extensionless file left by a local build.
+/cv/main

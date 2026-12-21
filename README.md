@@ -27,7 +27,7 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 - **[Top 2 - MDS Datathon FTU2 2026](https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026)** - First runner-up for a team project on Cozy brand health and growth opportunities.
 - **[Top 3 - Hackathon UTE 2026](https://github.com/solvarhuynh/hackathon-ute-2026)** - Built ShipCODE SENTINAL, an AI-powered scam detection app, with the ShipCODE team.
 - **[Top 10 - UIT DSC 2026](https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026)** - Built a Vietnamese legal information retrieval and question-answering system with the HCMUTE-ShipCODE team.
-- **[Top 1 - TOBC-AWS 2026](https://github.com/solvarhuynh/take-ownership-aws)** - Built a refurbished tech web shop in 90 minutes with Kiro and AgentWorks.
+- **[Top 1 - TOBC-AWS 2026](https://github.com/solvarhuynh/take-ownership-aws)** - Built a refurbished tech web shop in 90 minutes with Kiro and AgentWorks in AI AWS Cloud Club HUFLIT.
 
 ## Interests
 
@@ -52,9 +52,9 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/solvarhuynh/docai-platform">DocAI Platform</a></h3>
-<p>Contract review project exploring OCR and vision-language pipelines for structured clause extraction with source references.</p>
-<p><sub>Document Processing · OCR · VLMs · FastAPI · React</sub></p>
+<h3><a href="https://github.com/solvarhuynh/clausia">Clausia</a></h3>
+<p>Contract clause search with BM25, source-linked PDF/TXT excerpts, and evidence-span retrieval evaluation.</p>
+<p><sub>Document AI · Information Retrieval · BM25 · FastAPI · React</sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/solvarhuynh/aws-multilingual-tts">AWS Multilingual TTS</a></h3>
@@ -76,9 +76,9 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/solvarhuynh/insurance-risk-platform">Insurance Risk Platform</a></h3>
-<p>Insurance ETL, dimensional warehousing, quality gates, and risk dashboards, with a bounded historical claim-classification workflow.</p>
-<p><sub>Data Engineering · SQL Server · Airflow · scikit-learn · Dash</sub></p>
+<h3><a href="https://github.com/solvarhuynh/surface-trace">SurfaceTrace AI</a></h3>
+<p>Industrial surface-defect inspection on KolektorSDD2. Audited 3,335 images and implemented a reproducible SmallCNN/ResNet-18 classification pipeline; model training is pending.</p>
+<p><sub>Computer Vision · PyTorch · torchvision · ResNet-18 · Dataset Auditing</sub></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026">MDS Datathon FTU2 2026</a></h3>
