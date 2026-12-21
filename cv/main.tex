@@ -1,0 +1,213 @@
+\documentclass[10pt, letterpaper]{article}
+
+\usepackage[
+    ignoreheadfoot,
+    top=1 cm,
+    bottom=1 cm,
+    left=1 cm,
+    right=1 cm,
+    footskip=1.0 cm,
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 80, 150}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={HUYNH TRUNG NGHIA's CV},
+    pdfauthor={HUYNH TRUNG NGHIA},
+    pdfcreator={Solvar Huynh},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0.6cm}
+\pagenumbering{gobble}
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing{\section}{-1pt}{0.23 cm}{0.15 cm}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+
+\newenvironment{highlights}{
+    \begin{itemize}[topsep=0.10 cm, parsep=0.10 cm, partopsep=0pt, itemsep=0pt, leftmargin=0 cm + 10pt]
+}{\end{itemize}}
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[topsep=0.10 cm, parsep=0.10 cm, partopsep=0pt, itemsep=0pt, leftmargin=10pt]
+}{\end{itemize}}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0 cm + 0.00001 cm}{0 cm + 0.00001 cm}
+}{\end{adjustwidth}}
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{\par\kern\topsep}
+
+\let\hrefWithoutArrow\href
+
+\begin{document}
+    \begin{header}
+        \fontsize{25 pt}{25 pt}\selectfont HUYNH TRUNG NGHIA
+
+        \vspace{-1 pt}
+        \normalsize \textbf{AI ENGINEERING INTERN | VISION \& LLM, NLP}
+
+        \vspace{-2 pt}
+        \small
+        \faMapMarker*\ Ho Chi Minh City \enspace|\enspace
+        \href{mailto:solvarhuynh@gmail.com}{\color{black}\faEnvelope\ solvarhuynh@gmail.com}
+        \enspace|\enspace \faPhone\ 0817855316
+        \enspace|\enspace
+        \href{https://www.linkedin.com/in/solvarhuynh/}{\faLinkedin\ Solvar Huynh}
+        \enspace|\enspace
+        \href{https://github.com/solvarhuynh}{\faGithub\ Nghia Huynh}
+    \end{header}
+
+    \section{PROFILE}
+    \begin{onecolentry}
+        Third-year Data Engineering student focused on computer vision and deep learning, with an interest in
+        visual recognition and image understanding. Project experience in machine learning and information retrieval,
+        covering data preparation, model evaluation, and AI application integration.
+    \end{onecolentry}
+
+    \section{EDUCATION}
+    \begin{twocolentry}{Sep 2024 -- Expected 2028}
+        \textbf{HCMC University of Technology and Engineering (HCMUTE)}
+    \end{twocolentry}
+    \begin{onecolentry}
+        B.Eng. in Data Engineering \enspace|\enspace \textbf{GPA: 3.53/4.0} \\
+        \textbf{English:} TOEIC L\&R \textbf{685/990} \enspace|\enspace S\&W \textbf{280/400}
+    \end{onecolentry}
+
+    \section{SELECTED AI \& MACHINE LEARNING PROJECTS}
+    \begin{twocolentry}{\href{https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026}{\faGithub\ GitHub}}
+        \textbf{Vietnamese Legal Retrieval \& Question Answering}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \textit{Team leader -- Information Retrieval | UIT Data Science Challenge 2026}
+        \begin{highlights}
+            \item Led retrieval for legal RAG across \textbf{8,532 documents / 1.27M passages}, supplying evidence to the team's QA pipeline.
+            \item Combined FAISS + BM25, Reciprocal Rank Fusion, cross-encoder reranking, and XGBoost LambdaRank; supported grouped evaluation and checkpointed GPU inference on Modal.
+        \end{highlights}
+    \end{onecolentry}
+    \vspace{0.10 cm}
+
+    \begin{twocolentry}{\href{https://github.com/solvarhuynh/hackathon-ute-2026}{\faGithub\ GitHub}}
+        \textbf{ShipCODE SENTINAL -- Multimodal Scam Analysis}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \textit{Phishing Detection \& Shared AI Integration | Team project}
+        \begin{highlights}
+            \item Combined URL heuristics with a \textbf{64-tree Random Forest / 21 features} for phishing detection; integrated QR input processing.
+            \item Integrated Gemini text/image analysis with schema and evidence validation, privacy masking, and explicit fallback states when the provider fails.
+        \end{highlights}
+    \end{onecolentry}
+    \vspace{0.10 cm}
+
+    \begin{twocolentry}{\href{https://github.com/solvarhuynh/credit-risk-modeling}{\faGithub\ GitHub}}
+        \textbf{Credit Risk Modeling \& Explainable AI}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \textit{Modeling \& Application Owner | Team project}
+        \begin{highlights}
+            \item Built Logistic Regression / XGBoost pipelines on \textbf{1.345M labeled loans}, with leakage controls, SHAP explanations, and expected-loss analysis.
+            \item Tuned the threshold on validation; achieved \textbf{ROC-AUC 0.7232}, \textbf{PR-AUC 0.4000}, and \textbf{F1 0.4396} on a \textbf{269,070-loan held-out test set}.
+        \end{highlights}
+    \end{onecolentry}
+    \vspace{0.10 cm}
+
+    \begin{onecolentry}
+        \textbf{Clausia -- Contract Clause Search \& Review}\hfill
+        {\small Nov 2026 -- Present \enspace|\enspace \href{https://github.com/solvarhuynh/clausia}{\faGithub\ GitHub}}
+    \end{onecolentry}
+    \begin{onecolentry}
+        \textit{Personal project | Document AI \& Information Retrieval}
+    \end{onecolentry}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Built a CPU-based BM25 search pipeline for PDF/TXT contracts, returning clause excerpts with PDF page links or text offsets through a FastAPI API and React interface.
+            \item Added span-based retrieval evaluation with Hit@k and MRR@k, input provenance tracking, and tests for API behavior, search, and evaluation metrics.
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{TECHNICAL SKILLS}
+    \begin{onecolentry}
+        \textbf{Programming \& data:} Python, SQL, NumPy, pandas, data preprocessing, feature engineering \\
+        \textbf{ML \& deep learning:} PyTorch, scikit-learn, XGBoost, model evaluation, SHAP \\
+        \textbf{NLP \& retrieval:} RAG, FAISS, BM25, cross-encoder reranking, Gemini API \\
+        \textbf{Engineering tools:} Git, Docker, FastAPI, PostgreSQL, Modal
+    \end{onecolentry}
+
+    \section{HONORS \& CERTIFICATIONS}
+    \columnratio{0.5}
+    \begin{paracol}{2}
+        \small
+        \textbf{Honors}
+        \begin{highlights}
+            \item \href{https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026/blob/main/deliverables/achievements/certificate_runner_up_mds2026.png}{\color{black}\textbf{First Runner-up} -- MDS Datathon Challenge 2026 (FTU2)}
+            \item \href{https://github.com/solvarhuynh/hackathon-ute-2026/blob/main/docs/images/hackathon-third-place.jpg}{\color{black}\textbf{Third Prize} -- Hackathon HCM-UTE 2026}
+            \item \href{https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026/tree/main/assets/certificate}{\color{black}\textbf{Top 10} -- UIT Data Science Challenge 2026}
+            \item \href{https://github.com/solvarhuynh/take-ownership-aws/blob/main/assets/first-place-announcement.png}{\color{black}\textbf{First Prize} -- Take Ownership Build Challenge 2026, AI AWS Cloud Club HUFLIT}
+        \end{highlights}
+        \switchcolumn
+        \small
+        \textbf{Certifications}
+        \begin{highlights}
+            \item \href{}{Supervised Machine Learning: Regression and Classification -- DeepLearning.AI}
+            \item \href{}{Introduction to Deep Learning -- DataCamp}
+            \item \href{}{AWS Academy Graduate Data Engineering}
+        \end{highlights}
+    \end{paracol}
+
+\end{document}
