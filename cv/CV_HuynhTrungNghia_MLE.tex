@@ -137,33 +137,20 @@
     \begin{onecolentry}
         \textit{Team leader -- Information Retrieval | UIT Data Science Challenge 2026}
         \begin{highlights}
-            \item Led hybrid retrieval over \textbf{8,532 legal documents / 1.27M passages}, combining FAISS dense search, BM25, and Reciprocal Rank Fusion; team achieved a \textbf{LegalIR competition score of 0.954} and \textbf{Top 10} overall.
-            \item Integrated cross-encoder reranking and \textbf{16-feature XGBoost LambdaRank} with Modal GPU inference; ranker OOF evaluation on \textbf{7,000 queries} improved \textbf{Recall@5 from 92.09\% to 92.90\%} over the aggregation baseline.
+            \item Built a legal retrieval and question-answering system over \textbf{8,532 documents and 1.27M passages}; the team achieved a \textbf{LegalIR score of 0.954} and \textbf{Top 10} overall.
+            \item Improved \textbf{Recall@5 from 92.09\% to 92.90\%} on \textbf{7,000 queries} through reranking and learning-to-rank.
         \end{highlights}
     \end{onecolentry}
     \vspace{0.10 cm}
 
-    \begin{twocolentry}{\href{https://github.com/solvarhuynh/hackathon-ute-2026}{\faGithub\ GitHub}}
-        \textbf{ShipCODE SENTINAL -- Multimodal Scam Analysis}
+    \begin{twocolentry}{\href{https://github.com/solvarhuynh/argus-ai}{\faGithub\ GitHub}}
+        \textbf{Argus AI -- Industrial Visual Inspection}
     \end{twocolentry}
     \begin{onecolentry}
-        \textit{Phishing ML \& AI Integration | Hackathon HCM-UTE 2026}
+        \textit{Computer Vision \& Deep Learning | KolektorSDD2}
         \begin{highlights}
-            \item Trained a \textbf{64-tree Random Forest on 21 hostname features} using domain-disjoint UCI PhiUSIIL splits; exploratory evaluation on \textbf{33,957 URLs} achieved \textbf{F1 74.17\% / precision 81.65\%}, versus LR F1 70.79\%.
-            \item Integrated URL/QR analysis, threat-intelligence lookups, and shared Gemini text/image adapters, with evidence validation and privacy masking; RF warm-CPU inference measured \textbf{p95 2.31 ms} excluding network/API overhead.
-        \end{highlights}
-    \end{onecolentry}
-    \vspace{0.10 cm}
-
-    \begin{twocolentry}{\href{https://github.com/solvarhuynh/credit-risk-modeling}{\faGithub\ GitHub}}
-        \textbf{Credit Risk Modeling \& Explainable AI}
-    \end{twocolentry}
-    \begin{onecolentry}
-        \textit{ML Modeling, Explainability \& Prediction App | Team project}
-        \begin{highlights}
-            \item Built Logistic Regression, weighted Logistic, and XGBoost pipelines on \textbf{1.345M labeled loans / 103 inputs}; XGBoost improved validation \textbf{PR-AUC from 0.3853 to 0.3993} over the Logistic baseline.
-            \item Optimized the decision threshold on validation, raising \textbf{F1 from 0.1343 to 0.4400}; the locked model achieved \textbf{ROC-AUC 0.7232 / PR-AUC 0.4000} on \textbf{269,070 frozen-test loans}.
-            \item Added TreeSHAP on \textbf{5,000 validation samples}, risk tiers, and expected-loss scenarios; deployed a separate \textbf{six-input Dash demo} with local explanations on Render.
+            \item Audited \textbf{3,335 images} and prepared reliable train/validation/test splits for industrial defect inspection.
+            \item Trained \textbf{SmallCNN and ResNet-18} classifiers for PASS/FAIL inspection and evaluated their performance.
         \end{highlights}
     \end{onecolentry}
     \vspace{0.10 cm}
@@ -177,8 +164,19 @@
     \end{onecolentry}
     \begin{onecolentry}
         \begin{highlights}
-            \item Developed a source-grounded contract search application with overlapping passage segmentation and BM25 ranking, preserving PDF page references and exact text offsets through FastAPI and React.
-            \item Implemented evidence-span verification, \textbf{Hit@k / MRR@k} evaluation, and reproducible input tracking; added PDF text-layer checks and upload limits of \textbf{200 pages / 8 MiB}.
+            \item Built a contract clause search tool with source-linked PDF/TXT evidence and exact text locations.
+            \item Evaluated evidence retrieval with \textbf{Hit@k / MRR@k} and added document validation for reliable uploads.
+        \end{highlights}
+    \end{onecolentry}
+
+    \begin{twocolentry}{\href{https://github.com/solvarhuynh/hackathon-ute-2026}{\faGithub\ GitHub}}
+        \textbf{ShipCODE SENTINAL -- Multimodal Scam Analysis}
+    \end{twocolentry}
+    \begin{onecolentry}
+        \textit{Phishing ML \& AI Integration | Hackathon HCM-UTE 2026}
+        \begin{highlights}
+            \item Trained a phishing detector on \textbf{33,957 URLs}, achieving \textbf{F1 74.17\%} and \textbf{precision 81.65\%}.
+            \item Built multimodal scam analysis for URLs, QR codes, text, images, and audio with evidence validation and privacy protection.
         \end{highlights}
     \end{onecolentry}
 
@@ -186,8 +184,8 @@
     \begin{onecolentry}
         \textbf{Programming \& data:} Python, SQL, NumPy, pandas, data preprocessing, feature engineering \\
         \textbf{ML \& deep learning:} PyTorch, scikit-learn, XGBoost, model evaluation, SHAP \\
-        \textbf{NLP \& retrieval:} RAG, FAISS, BM25, cross-encoder reranking, Gemini API \\
-        \textbf{Engineering tools:} Git, Docker, FastAPI, PostgreSQL, Modal
+        \textbf{NLP \& retrieval:} RAG, FAISS, BM25, cross-encoder reranking, API \\
+        \textbf{Engineering tools:} Git, Docker, FastAPI, PostgreSQL, Cloud computing
     \end{onecolentry}
 
     \section{HONORS \& CERTIFICATIONS}
@@ -198,8 +196,9 @@
         \begin{highlights}
             \item \href{https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026/blob/main/deliverables/achievements/certificate_runner_up_mds2026.png}{\color{black}\textbf{First Runner-up} -- MDS Datathon Challenge 2026 (FTU2)}
             \item \href{https://github.com/solvarhuynh/hackathon-ute-2026/blob/main/docs/images/hackathon-third-place.jpg}{\color{black}\textbf{Third Prize} -- Hackathon HCM-UTE 2026}
+            \item \href{https://github.com/nguyenkhang310/FinalHackathonIU/blob/main/docs/assets/giai.png}{\color{black}\textbf{Third Prize} -- Hackathon IU 2026}
             \item \href{https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026/tree/main/assets/certificate}{\color{black}\textbf{Top 10} -- UIT Data Science Challenge 2026}
-            \item \href{https://github.com/solvarhuynh/take-ownership-aws/blob/main/assets/first-place-announcement.png}{\color{black}\textbf{First Prize} -- Take Ownership Build Challenge 2026, AI AWS Cloud Club HUFLIT}
+            \item \href{https://github.com/solvarhuynh/take-ownership-aws/blob/main/assets/first-place-announcement.png}{\color{black}\textbf{First Prize} -- Take Ownership Build Challenge 2026, AI AWS Cloud}
         \end{highlights}
         \switchcolumn
         \small
