@@ -69,6 +69,11 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 <p>Survey data cleaning, brand health analysis, and visual storytelling to guide Cozy's growth strategy. Top 2 at MDS Datathon FTU2 2026.</p>
 <p><sub>Python · pandas · Data Analysis · Visualization · Market Research</sub></p>
 </td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/solvarhuynh/insurance-risk-platform">Insurance Risk Platform</a></h3>
+<p>Built an insurance data platform that turns 10.3M source observations into traceable warehouse data, quality reports, risk analysis, and dashboard insights.</p>
+<p><sub>Data Engineering · SQL Server · Airflow · Plotly Dash · Docker</sub></p>
+</td>
 </tr>
 </table>
 
