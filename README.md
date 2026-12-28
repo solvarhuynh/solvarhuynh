@@ -58,9 +58,9 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 <p><sub>Computer Vision · PyTorch · torchvision · ResNet-18 · Dataset Auditing</sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/solvarhuynh/aws-multilingual-tts">AWS Multilingual TTS</a></h3>
-<p>Web and mobile speech synthesis with document input, translation, asynchronous audio jobs, and shared recording history on AWS.</p>
-<p><sub>Text-to-Speech · AWS Lambda · S3 · Python · React · Expo</sub></p>
+<h3><a href="https://github.com/solvarhuynh/hackathon-ute-2026">ShipCODE SENTINAL</a></h3>
+<p>Scam analysis for text, images, links, and audio, with a shared API for web, mobile, and Telegram. Top 3 at Hackathon UTE 2026.</p>
+<p><sub>AI · FastAPI · PostgreSQL · React · Expo</sub></p>
 </td>
 </tr>
 <tr>
@@ -68,11 +68,6 @@ I build practical data and AI projects, with a focus on reliable data workflows,
 <h3><a href="https://github.com/solvarhuynh/MDS-Datathon-FTU2-2026">MDS Datathon FTU2 2026</a></h3>
 <p>Survey data cleaning, brand health analysis, and visual storytelling to guide Cozy's growth strategy. Top 2 at MDS Datathon FTU2 2026.</p>
 <p><sub>Python · pandas · Data Analysis · Visualization · Market Research</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/solvarhuynh/hackathon-ute-2026">ShipCODE SENTINAL</a></h3>
-<p>Scam analysis for text, images, links, and audio, with a shared API for web, mobile, and Telegram. Top 3 at Hackathon UTE 2026.</p>
-<p><sub>AI · FastAPI · PostgreSQL · React · Expo</sub></p>
 </td>
 </tr>
 </table>
